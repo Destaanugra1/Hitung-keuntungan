@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tv_title" type="id" />
+    <item name="et_pemasukan" type="id" />
+    <item name="btn_hitung" type="id" />
+    <item name="tv_operasional" type="id" />
+    <item name="tv_pajak" type="id" />
+    <item name="tv_total" type="id" />
+    <item name="tv_footer" type="id" />
+</resources>
